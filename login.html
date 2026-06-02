@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login</title>
+
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #d6e4ff);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-box {
+
+      background: white;
+      padding: 30px;
+
+      width: 300px;
+
+      border-radius: 20px;
+
+      text-align: center;
+
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4f8b;
+      }
+
+    input {
+
+      width: 100%;
+
+      padding: 12px;
+
+      margin-top: 10px;
+
+      border-radius: 10px;
+
+      border: 1px solid #ccc;
+
+      box-sizing: border-box;
+    }
+
+    button {
+
+      width: 100%;
+
+      padding: 12px;
+
+      margin-top: 15px;
+
+      border: none;
+
+      background: #ff4f8b;
+
+      color: white;
+
+      border-radius: 10px;
+
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff2f74;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+
+    <h1> Login </h1>
+
+    <input
+      type="text"
+      id="username"
+      placeholder="Username"
+    >
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Password"
+    >
+
+    <button onclick="login()">
+      Login
+    </button>
+
+  </div>
+
+  <script>
+
+    function login() {
+
+      let username =
+        document.getElementById("username").value;
+
+      let password =
+        document.getElementById("password").value;
+
+      if(username !== "" && password !== "") {
+
+        localStorage.setItem("user", username);
+
+        window.location.href = "dashboard.html";
+
+      }
+
+      else {
+
+        alert("Please enter username and password");
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>

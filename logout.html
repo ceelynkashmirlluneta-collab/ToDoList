@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Logout</title>
+
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+
+      background: linear-gradient(135deg, #ffd6e8, #d6e4ff);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      height: 100vh;
+      margin: 0;
+    }
+
+    .logout-box {
+
+      background: white;
+
+      padding: 40px;
+
+      border-radius: 20px;
+
+      text-align: center;
+
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4f8b;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: gray;
+      margin-bottom: 20px;
+    }
+
+    button {
+
+      padding: 12px 20px;
+
+      border: none;
+
+      border-radius: 10px;
+
+      background: #ff4f8b;
+
+      color: white;
+
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff2f74;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="logout-box">
+
+    <h1>👋 Logged Out</h1>
+
+    <p>
+      You have successfully logged out.
+    </p>
+
+    <a href="login.html">
+
+      <button>
+        Login Again
+      </button>
+
+    </a>
+
+  </div>
+
+  <script>
+
+    localStorage.removeItem("user");
+
+  </script>
+
+</body>
+</html>
